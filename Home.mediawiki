@@ -1,0 +1,11 @@
+Guía de la Presentación Ejecutiva:
+
+-¿Qué es un ERP?
+-¿Qué ventajas tiene un ERP?
+-Odoo
+-Framework MVC
+-Interoperabilidad XML-RPC
+-Comunidad Bachaco-Ve
+-Unidades Productivas
+-Experiencias Exitosas
+-Roadmap
